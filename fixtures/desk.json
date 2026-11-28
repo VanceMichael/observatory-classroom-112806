@@ -1,0 +1,18 @@
+{
+  "instrument": "I2",
+  "modes": [
+    "wide",
+    "narrow"
+  ],
+  "operator": "O6",
+  "delegates": [
+    {
+      "school": "S4",
+      "group": "G25",
+      "from": "T4",
+      "to": "T5"
+    }
+  ],
+  "windowFrom": "2026-12-05T01:42:00Z",
+  "publicAudience": "hall-display"
+}

@@ -1,0 +1,77 @@
+{
+  "routes": [
+    {
+      "method": "POST",
+      "path": "/desk/control",
+      "request": {
+        "station": "OBS",
+        "instrument": "I2",
+        "prior": 17,
+        "holder": "O6"
+      },
+      "responses": [
+        [
+          202,
+          {
+            "operation": "C71",
+            "confirmed": false
+          }
+        ],
+        [
+          409,
+          {
+            "operation": "C71",
+            "confirmed": false
+          }
+        ]
+      ],
+      "notes": "控制请求涉及 prior 控制代次。202 只表示控台受理。提交后可按 operation 查询，重复的同一转换返回原 operation。"
+    },
+    {
+      "method": "GET",
+      "path": "/desk/control/C71",
+      "request": null,
+      "responses": [
+        [
+          200,
+          {
+            "current": 17,
+            "state": "waiting"
+          }
+        ],
+        [
+          200,
+          {
+            "current": 18,
+            "retired": 17,
+            "holder": "O6",
+            "state": "applied"
+          }
+        ]
+      ],
+      "notes": "applied 确认只有 current 已安装且 retired 已退出。"
+    },
+    {
+      "method": "POST",
+      "path": "/desk/exposure",
+      "request": {
+        "station": "OBS",
+        "instrument": "I2",
+        "ticket": 17,
+        "mode": "wide",
+        "group": "G25",
+        "ref": "E51"
+      },
+      "responses": [
+        [
+          202,
+          {
+            "ref": "E51",
+            "phase": "queued"
+          }
+        ]
+      ],
+      "notes": "提交返回 queued 时，受理与数据归属仍以成像事件流为准。"
+    }
+  ]
+}

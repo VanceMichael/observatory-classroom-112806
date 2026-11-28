@@ -1,0 +1,22 @@
+[
+  {
+    "school": "S4",
+    "group": "G25",
+    "teacher": "T4",
+    "instrument": "I2",
+    "mode": "wide",
+    "start": "2026-12-05T01:00:00Z",
+    "end": "2026-12-05T02:00:00Z",
+    "exposures": 2
+  },
+  {
+    "school": "S8",
+    "group": "G39",
+    "teacher": "T8",
+    "instrument": "I2",
+    "mode": "narrow",
+    "start": "2026-12-05T01:40:00Z",
+    "end": "2026-12-05T02:40:00Z",
+    "exposures": 1
+  }
+]

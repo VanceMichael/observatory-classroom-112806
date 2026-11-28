@@ -1,0 +1,30 @@
+[
+  {
+    "event": "image",
+    "station": "OBS",
+    "ticket": 17,
+    "ref": "E51",
+    "blob": "pixel-fixture-51"
+  },
+  {
+    "event": "accepted",
+    "station": "OBS",
+    "ticket": 17,
+    "ref": "E51",
+    "group": "G25"
+  },
+  {
+    "event": "rejected",
+    "station": "OBS",
+    "ticket": 17,
+    "ref": "E52",
+    "reason": "local-takeover"
+  },
+  {
+    "event": "image",
+    "station": "OBS",
+    "ticket": 17,
+    "ref": "E51",
+    "blob": "pixel-fixture-51"
+  }
+]
